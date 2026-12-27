@@ -1,59 +1,30 @@
-# Salla7ly
+# Sala7ly — Frontend
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.26.
+The Angular client for Sala7ly, a platform that connects customers with home-maintenance technicians. It handles sign-in, service requests, and the dashboards that customers, technicians and admins use to follow a request from start to finish.
 
-## Development server
+This is the frontend part of a team graduation project from the ITI .NET Full Stack Web Development track, kept as a copy on my account so my contribution is easy to review. The commit history belongs to the whole team.
 
-To start a local development server, run:
+## Tech Stack
+- Angular
+- TypeScript
+- HTML / CSS
+- REST API integration with the ASP.NET Core backend
 
-```bash
-ng serve
-```
+## My Contribution
+- Built Angular screens and dashboards for the technician and admin sides, including the request list, request details and status views.
+- Connected the UI to the backend REST API, handling the loading and error states for each request.
+- Built and validated the forms used to submit and update a service request.
+- Fixed layout and data-binding issues across the pages while the team was integrating the frontend with the backend.
+- Improved the project's problem statement and description with AI assistance, to make the scope and the value of the project clearer.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Team
+Graduation project, ITI .NET Full Stack Web Development track, 2026.
 
-## Code scaffolding
+## Running the client
+1. Run npm install to install the dependencies.
+2. Point the API base URL in the environment file to your running backend.
+3. Run ng serve and open http://localhost:4200.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+1. Run npm install to install the dependencies.
+2. Point the API base URL in the environment file to your running backend.
+3. Run ng serve and open http://localhost:4200.
