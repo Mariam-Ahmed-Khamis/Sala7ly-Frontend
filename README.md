@@ -24,7 +24,5 @@ Graduation project, ITI .NET Full Stack Web Development track, 2026.
 1. Run npm install to install the dependencies.
 2. Point the API base URL in the environment file to your running backend.
 3. Run ng serve and open http://localhost:4200.
-
-1. Run npm install to install the dependencies.
-2. Point the API base URL in the environment file to your running backend.
+\2. Point the API base URL in the environment file to your running backend.
 3. Run ng serve and open http://localhost:4200.
